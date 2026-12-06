@@ -212,5 +212,6 @@ Próxima sesión (objetivo concreto):
 - [ ] S001: iniciar analizador de resultados con JavaScript.
 - [ ] Reforzar lectura de callbacks y funciones; evaluar async/await de nuevo con código autónomo.
 - [ ] Diseñar un laboratorio de creación y eliminación de registros, comparar verificación de BD con validación por API y probar cleanup cuando falle una assertion.
+- [ ] Pedido de Johan (2026-12-06): crear un manejo de errores propio (clase de error / interfaz) que pueda replicar en apps propias. Retomarlo al llegar a excepciones y clases.
 - [ ] Elegir aplicación de prueba local al llegar a la fase Playwright.
 - [ ] Guardar commits pequeños con evidencias y actualizar este archivo al final de cada sesión.
