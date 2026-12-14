@@ -1,11 +1,8 @@
-const results = [
-    {"id":"T01","module":"auth","status":"passed","durationMs":120},
-    {"id":"T02","module":"patients","status":"failed","durationMs":900},
-    {"id":"T03","module":"auth","status":"passed","durationMs":250},
-    {"id":"T04","module":"appointments","status":"failed","durationMs":1600},
-    {"id":"T05","module":"patients","status":"passed","durationMs":300},
-    {"id":"T06","module":"appointments","status":"skipped","durationMs":0}
-];
+const fs = require("node:fs");
+const path = require("node:path");
+
+const data = fs.readFileSync(path.join(__dirname, 'results.json'), "utf-8")
+const results = JSON.parse(data);
 
 function countByModule(arr) {
     let obj = {};

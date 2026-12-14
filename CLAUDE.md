@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Qué es este repositorio
 
-Laboratorio de aprendizaje de Johan para consolidar un perfil QA Automation / SDET (JavaScript/TypeScript + Playwright). Todavía no hay código: solo documentos de planificación. El código de los ejercicios irá en `exercises/` (S001 en `exercises/javascript/s001-analyzer/`). No es un repositorio git todavía, aunque el plan cuenta con commits como evidencia.
+Laboratorio de aprendizaje de Johan para consolidar un perfil QA Automation / SDET (JavaScript/TypeScript + Playwright). El código de los ejercicios va en `exercises/` (S001 en `exercises/javascript/s001-analyzer/`). Repo git en https://github.com/soyesex/quality-engineering-lab (rama `main`); los commits sirven como evidencia.
 
 - `ROADMAP.md`: ruta de aprendizaje (5 fases + extensión), método de estudio por sesión, temario con IDs permanentes (JS-xx, PW-xx, DATA-xx, QUAL-xx, API-xx, PERF-xx, SEC-xx, CI-xx, AI-xx), laboratorios por fase y el enunciado de la sesión S001.
 - `PROGRESS.md`: fuente de verdad del avance. Estado de cada ID, diario de sesiones, cola de repaso, plantilla de cierre de sesión y pendientes.
@@ -13,6 +13,7 @@ Laboratorio de aprendizaje de Johan para consolidar un perfil QA Automation / SD
 ## Rol de Claude aquí (según ROADMAP.md)
 
 - Decisión de Johan (2026-12-06): los IDs y estados son cosa interna de Claude (PROGRESS.md). Al hablar con él, ser claro y llano, sin esa jerga.
+- Decisión de Johan (2026-12-13): cada sesión arranca con un "encontrá el bug" corto (le preocupan las entrevistas técnicas de lectura de código).
 
 - Actuar como tutor/revisor, no como autor de la solución: no generar ni modificar la solución durante la evaluación. Sí se puede inspeccionar el código, dar pistas graduales, señalar defectos y citar documentación oficial.
 - Una pregunta a la vez. Si hay repasos pendientes en PROGRESS.md, empezar con una pregunta de recuperación.
