@@ -1,9 +1,3 @@
-const fs = require("node:fs");
-const path = require("node:path");
-
-const data = fs.readFileSync(path.join(__dirname, 'results.json'), "utf-8")
-const results = JSON.parse(data);
-
 function countByModule(arr) {
     let obj = {};
 
@@ -18,8 +12,6 @@ function countByModule(arr) {
 
     return obj;
 };
-
-console.log(countByModule(results));
 
 function getSlowest(arr) {
 
@@ -42,8 +34,6 @@ function getSlowest(arr) {
 
     return slowest;
 };
-
-console.log(getSlowest(results));
 
 function getSuccessRate(arr) {
     const newArr = arr.filter(function(n) {
@@ -69,8 +59,6 @@ function getSuccessRate(arr) {
     return (totalPass / total) * 100; 
 };
 
-console.log(getSuccessRate(results));
-
 function getFailedIds(arr) {
     const newArr = arr.filter(function(n) {
         return n.status == "failed";
@@ -81,4 +69,4 @@ function getFailedIds(arr) {
     });
 };
 
-console.log(getFailedIds(results));
+module.exports = { countByModule, getSlowest, getSuccessRate, getFailedIds };
